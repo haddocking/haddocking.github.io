@@ -1794,4 +1794,4 @@ your trajectory. If you are serious about MD simulations, be sure to read the
 and get acquainted with the tools it offers.
 
 You might want to use the representatives you just selected in the tutorial for
-[data-driven docking calculations](/education/molmod_online/docking)!
+[data-driven docking calculations](/education/molmod_online-2026/docking)!

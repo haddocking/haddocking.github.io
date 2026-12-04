@@ -20,7 +20,7 @@ The [press release](https://www.nobelprize.org/prizes/chemistry/2024/press-relea
 Demis Hassabis and John Jumper have developed an AI model to solve a 50-year-old problem: predicting proteins’ complex structures. These discoveries hold enormous potential*".
 This prize was awarded to the developers of AlphaFold2, a tool capable of predicting protein structures with an accuracy previously unseen
 Many of AlphaFold2’s predictions at [Critical Assessment of Protein Structure Prediction](https://predictioncenter.org/index.cgi){:target="_blank"} (CASP) were so accurate as to be indistinguishable from experimentally solved protein structures. Shortly after the release of AlphaFold2, [AlphaFold-Multimer](https://www.biorxiv.org/content/10.1101/2021.10.04.463034v1){:target="_blank"}, was introduced, extending the approach to the prediction of **protein–protein complexes**() rather than individual protein structures.
-More background on the evolution from DeepMind’s early work on game-playing AI to AlphaFold2, as well as practical guidance on running AlphaFold-Multimer in Google Colab, can be found [here](https://www.bonvinlab.org/education/molmod_online/alphafold/){:target="_blank"}.
+More background on the evolution from DeepMind’s early work on game-playing AI to AlphaFold2, as well as practical guidance on running AlphaFold-Multimer in Google Colab, can be found [here](https://www.bonvinlab.org/education/molmod_online-2026/alphafold/){:target="_blank"}.
 
 
 By the time AlphaFold2 was awarded the Nobel Prize, an even more powerful model had already been published.[AlphaFold3](https://www.nature.com/articles/s41586-024-07487-w){:target="_blank"} (AF3), unlike its predecessors, it is designed to predict the structures of a broad range of macromolecular complexes, including not only protein–protein complexes but also complexes involving DNA, RNA, small molecules, and ions
@@ -78,7 +78,7 @@ You can find a description of the metrics online, for example:
 * An FAQ & Guides page of the AF Server: [https://alphafoldserver.com/guides#overview:](https://alphafoldserver.com/guides#overview:){:target="_blank"}.  Navigate to "Section 3: Interpreting results from AlphaFold Server" to see info about the metrics specifically.
 
 Take a look at the result page:
-<img src="education/molmod_online/p53_MDM2_AF3_Server.png" style="margin-left: auto;margin-right:auto">
+<img src="education/molmod_online-2026/p53_MDM2_AF3_Server.png" style="margin-left: auto;margin-right:auto">
 
 <a class="prompt prompt-question">
 Look at the pLDDT of MDM2. Can you trust this model? What about the N-ter? 

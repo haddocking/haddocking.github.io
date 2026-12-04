@@ -391,7 +391,7 @@ It describes the local mobility of the macromolecule, with 0 being the least mob
 How do the residues properties change depending on the position in the protein? For example polar, hydrophobic or aromatic residues. Which parts of the protein are more stable and which on the other hand more flexible?
 </a>
 
-<img src="/education/molmod_online/SM_colour_2024.png">
+<img src="/education/molmod_online-2026/SM_colour_2024.png">
 
 Color scheme explanations taken from: [https://swissmodel.expasy.org/docs/help](https://swissmodel.expasy.org/docs/help#colour_schemes){:target="_blank"}
 
@@ -471,7 +471,7 @@ Investigate a selected model and its structural properties. What is the percenta
 
 A Ramachandran plot is a way to visualize backbone dihedral angles of amino acid residues in the model against energetically favored regions of dihedrals of amino acids in general. These favored regions were obtained from more than 12000 experimental structures from [PISCES](https://pubmed.ncbi.nlm.nih.gov/12912846/){:target="_blank"}. Moreover the model is validated by [Molprobity](https://molprobity.lbl.gov){:target="_blank"} both locally and globally. The quality of the structure is then expressed in Molprobity score, which should be as low as possible, and the percentage of Ramachandran Favoured residues, ideally above 98%. Clash score, outliers and bad angles and bonds should be as well as low as possible. More about structure assessment can be found in its [documentation](https://swissmodel.expasy.org/assess/help){:target="_blank"}. Examples of Ramachandran plots for all residues below:
 
-<img src="/education/molmod_online/ramachandran.png">
+<img src="/education/molmod_online-2026/ramachandran.png">
 
 SWISS-MODEL offers a comprehensive overview of selected models, which can be open in a separate window.
 
@@ -482,7 +482,7 @@ Select models that you wish to compare by checking the *Compare* box under **Str
 
 On this page we see the list of models, the *Consistency with Ensemble* plot, the *Ensemble Variance* plot and superposed 3D structures of the models. In this case the ensemble represents the ensemble of selected models, thus consistency doesn't indicate  local quality of the model, but how consistent the residue quality is within the ensemble of models. Red color in both the *Ensemble variance* plot and in the 3D overlay shows higher differences of this region between models. If one aims to see the local quality of the model calculated with QMEAN, choose the QMEAN coloring method as in the example below:
 
-<img src="/education/molmod_online/model_comparison.png">
+<img src="/education/molmod_online-2026/model_comparison.png">
 
 
 Notice how the selected residues are highlighted simultaneously in all plots, i.e. if you point at the *Consistency with Ensemble* plot, you will see where the given residue is in the sequence as well as in the 3D structure. The lower the consistency value, the more flexible the region is. This can be a good tool to quickly evaluate which model is the most stable one and which regions to take into account for further modelling. The default coloring scheme in the molecular viewer is consistency, or local deviations of a protein from the 'consensus' extracted from other selected models.
@@ -516,4 +516,4 @@ one representative. This model can now be used to offer insights on the binding 
 on the structure of the mouse MDM2 protein, or to seed new computational analysis such as docking.
 
 You might want to continue with the tutorial on
-[molecular dynamics simulations](/education/molmod_online/simulation)!
+[molecular dynamics simulations](/education/molmod_online-2026/simulation)!

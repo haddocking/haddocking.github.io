@@ -28,7 +28,7 @@ independently.
 [//]: # (Due to the unfortunate COVID-19 reasons, this course has been updated to a fully online version, which can be easily followed remotely.)
 
 
-### Part 1: [Homology modelling](/education/molmod_online/modelling)
+### Part 1: [Homology modelling](/education/molmod_online-2026/modelling)
 
 This first module is about performing homology modelling of a protein, consisting of:
 
@@ -38,7 +38,7 @@ This first module is about performing homology modelling of a protein, consistin
 * and Model estimation.
 
 
-### Part 2: [Molecular dynamic simulations of a peptide](/education/molmod_online/simulation)
+### Part 2: [Molecular dynamic simulations of a peptide](/education/molmod_online-2026/simulation)
 
 This module introduces Molecular Dynamics (MD) simulations of proteins.
 The simulation protocol can be used as a starting point for the investigation of protein dynamics (provided your system does not contain non-standard groups).
@@ -48,7 +48,7 @@ By the end of this tutorial, you should know the steps involved in:
 * running
 * and analyzing a simulation, including critically assessing the choices made at the different steps.
 
-### Part 3: [Protein-peptide data-driven docking](/education/molmod_online/docking)
+### Part 3: [Protein-peptide data-driven docking](/education/molmod_online-2026/docking)
 
 The third module introduces protein-peptide docking using the [HADDOCK2.4 web server](https://wenmr.science.uu.nl/haddock2.4/).
 It also introduces the ARCTIC3D web server for interface prediction, based on clustering of structural protein interface information.
@@ -199,21 +199,21 @@ If time is an issue, start with the molecular dynamics simulations and, while th
   </tr>
   <tr>
     <td style="padding:10px">
-      <a href="/education/molmod_online/modelling"
+      <a href="/education/molmod_online-2026/modelling"
          alt="Structure prediction of the mouse MDM2 protein using SSWISS-MODEL"
          title="Structure prediction of the mouse MDM2 protein using SWISS-MODEL">
          <img src="/images/molmod/hm_protein.jpg" class="col-table">
       </a>
     </td>
     <td style="padding:10px">
-      <a href="/education/molmod_online/simulation"
+      <a href="/education/molmod_online-2026/simulation"
          alt="Molecular dynamics simulation of a mouse p53 peptide fragment using GROMACS."
          title="Molecular dynamics simulation of a mouse p53 peptide fragment using GROMACS.">
          <img src="/images/molmod/md_ensemble.jpg" class="col-table">
       </a>
     </td>
     <td style="padding:10px">
-      <a href="/education/molmod_online/docking"
+      <a href="/education/molmod_online-2026/docking"
          alt="Data-driven structure prediction of the mouse MDM2/p53 protein-peptide complex using HADDOCK."
          title="Data-driven structure prediction of the mouse MDM2/p53 protein-peptide complex using HADDOCK.">
          <img src="/images/molmod/protein_cmplx.jpg" class="col-table">
@@ -234,7 +234,7 @@ If time is an issue, start with the molecular dynamics simulations and, while th
       In this bonus module you will discover the power of artificial intelligence (AI) for structural biology. We will introduce AlphaFold 3 and use it to model the MDM2/p53 protein-peptide complex from sequence only.
     </td>
     <td style="width: 220px">
-      <a href="/education/molmod_online/alphafold3"
+      <a href="/education/molmod_online-2026/alphafold3"
         alt="Modelling the MDM2/p53 complex using AlphaFold3."
         title="Modelling the MDM2/p53 complex using AlphaFold3.">
         <img src="/images/molmod/alphafold_link-cropped.png" class="col-table" style="border-radius: 50%;">
