@@ -15,7 +15,7 @@ image:
 <img src="/images/HADDOCK3-logo.png" width="50%">
 </center>
 
-_Version:_ 2025.5.0
+_Version:_ 2026.12.0
 
 _Authors:_ Computational structural biology group, Utrecht University  
 

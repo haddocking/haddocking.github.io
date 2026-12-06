@@ -6,6 +6,21 @@ comments: false
 image:
   feature: pages/banner_software.jpg
 ---
+### Changes version December 2026
+- Links added for alpha-D sugars to Ser and Thr (A1S/A1T patches) and adds the missing alpha O-glycosylation parameters
+- Replaced the HLY residue, which had its hydroxyl on CE, by 5-hydroxylysine (LYZ, PDB atom names, OH on CD)
+- Added missing parameters for modified amino acids
+- Added support for succinylated lysine (SLL)
+- Fixed the missing C2 chirality improper of sialic acid in the alpha(2,3), (2,6) and (2,8) linkage patches
+- Aligned the force field parameters to haddock3
+- Aligned re_dmso.inp to re_h2o.inp
+- Remove the ion restraint energy from the final AIR energy
+- Put the automatic ion restraints in their own NOE class (biharmonic, scale 1) instead of a duplicate dist class
+- Set up runs from job_params.json files that have no temptrash_dir, e.g. examples/protein-protein
+- Switched on hydrogen bond restraints automatically when an hbond file is provided 
+- Added log-normal distance restraints as a new restraint class (LOGN_FILE in run.param); requires a CNS executable with the log-normal potential
+- Updated the emtools python scripts
+
 
 ### Changes - version October 2026
 - New glycan residues: 1-O-methyl-α-GlcNAc (NAA) and 1-O-methyl-α-GalNAc (NGM)
