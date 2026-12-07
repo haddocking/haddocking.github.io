@@ -29,13 +29,12 @@ In the definition of those residues, one distinguishes between ***"active"*** an
 <hr>
 ## Use of bioinformatic interface predictions  
 
-In absence of any experimental information on the interaction surfaces, you might want to try to predict them based on sequence conservation and other properties. We have developed for this purpose interface prediction software called [WHISCY](https://wenmr.science.uu.nl/whiscy){:target="_blank"} and [CPORT](https://alcazar.science.uu.nl/services/CPORT){:target="_blank"}. They have been designed to provide an easy interface to HADDOCK and will output, among others, lists of active and passive residues for HADDOCK. CPORT is a meta predictor that integrates results from various other servers. Many others such predictors do exist!
+In absence of any experimental information on the interaction surfaces, you might want to try to predict them based on sequence conservation and other properties. We have developed for this purpose interface prediction software called [WHISCY](https://wenmr.science.uu.nl/whiscy){:target="_blank"}. It has been designed to provide an easy interface to HADDOCK and will output, among others, lists of active and passive residues for HADDOCK. Many others such predictors do exist!
 
 For more information refer to:  
 
  *  S.J. de Vries, A.D.J. van Dijk and A.M.J.J. Bonvin. [WHISCY: WHat Information does Surface Conservation Yield? Application to data-driven docking.](https://doi.org/doi:10.1002/prot.20842){:target="_blank"}, _Proteins: Struc. Funct. & Bioinformatics_, **63**, 479-489 (2006).  
 
- *  S.J. de Vries and A.M.J.J. Bonvin. [CPORT: a Consensus Interface Predictor and its Performance in Prediction-driven Docking with HADDOCK.](https://doi.org/doi:10.1371/journal.pone.0017695){:target="_blank"}, _PlosONE_, **6** e17695 (2011).
 
 
 <hr>

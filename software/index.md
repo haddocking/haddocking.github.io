@@ -65,6 +65,11 @@ This page provide you links to software, web services and datasets of the comput
     PowerFit is a Python package and simple command-line program to automatically fit high-resolution atomic structures in cryo-EM densities.<br>
     Also available as **[web service](https://alcazar.science.uu.nl/services/POWERFIT){:target="_blank"}**
 
+  * [**ProABC-2**](https://github.com/haddocking/proabc-2){:target="_blank"}:
+    ProABC-2 predicts the antibody residues that contact the antigen (the paratope) from the heavy and light chain sequences,
+    and the nature of the interactions they are most likely involved in (hydrophobic or hydrophilic).<br>
+    Also available as **[web service](https://wenmr.science.uu.nl/proabc2){:target="_blank"}**
+
   * [**Samplex**](https://github.com/haddocking/samplex){:target="_blank"}:
     Samplex is an automatic and unbiased method to distinguish perturbed and unperturbed regions in a protein existing 
     in two distinct states (folded/partially unfolded, bound/unbound). Samplex takes as input a set of data and the corresponding 

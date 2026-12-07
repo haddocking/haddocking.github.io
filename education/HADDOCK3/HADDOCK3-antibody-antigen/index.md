@@ -644,7 +644,7 @@ allowed range?
 ### Identifying the paratope of the antibody
 
 Nowadays several computational tools can identify the paratope (the residues of the hypervariable loops involved in binding) from the provided antibody sequence.
-In this tutorial, we are providing you with the corresponding list of residue obtained using [ProABC-2](https://github.com/haddocking/proabc-2){:target="_blank"}.
+In this tutorial, we are providing you with the corresponding list of residue obtained using [ProABC-2](https://wenmr.science.uu.nl/proabc2){:target="_blank"} (code on [GitHub](https://github.com/haddocking/proabc-2){:target="_blank"}).
 ProABC-2 uses a convolutional neural network to identify not only residues which are located in the paratope region 
 but also the nature of interactions they are most likely involved in (hydrophobic or hydrophilic).
 The work is described in [Ambrosetti, *et al* Bioinformatics, 2020](https://academic.oup.com/bioinformatics/article/36/20/5107/5873593){:target="_blank"}.
