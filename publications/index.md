@@ -6,6 +6,8 @@ image:
 ---
 ## 2026
 
+* S. Elsaid, Y. Zhu, M. Lin, N. Ambaye, X. Wu, J. Hu, S. Gardiner, Y. Yu, V.G.P. Reys, N.B. Chandar, J.C. Ferreira, R. Eskandari, W.M. Rabeh, D. Della Corte, C.-G. Zhan, **A.M.J.J. Bonvin**, C. Xu and S.S. Tee. [Ketohexokinase-C facilitates both fructose and protein phosphorylation in the liver](https://doi.org/10.1016/j.ijbiomac.2026.155507). _Int. J. Biol. Macromol._ 155507 (2026).
+
 * A. Engel, S. Verhoeven, B. Schilperoort, R. Vargas Honorato and **A.M.J.J. Bonvin**. [PowerFit: An updated framework for fast rigid-body fitting into cryo-EM density maps.](https://doi.org/10.64898/2026.09.29.755289). _bioRxiv_, 2026.09.29.755289 (2026).
 
 * B. Abanades, A. Roncoli, M. Bhagawati, P. Kessel,  S. Imhof-Jung, D. Doerr, J. Schilz, S. Vasilaki, F. Seeger, **A.M.J.J. Bonvin**, R. Bonneau, V. Gligorijevic and A. Vangone. [MIMOSA: Guiding De Novo Antibody Design with Natural Interaction Fingerprints](https://doi.org/10.64898/2026.09.24.753155). _bioRxiv_, 2026.09.24.753155 (2026).
