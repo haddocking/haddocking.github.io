@@ -10,7 +10,7 @@ image:
 {:.no_toc}
 
 This tutorial introduces protein-protein docking using the HADDOCK web server. It also introduces
-the CPORT web server for interface prediction, based on evolutionary conservation and other
+the WHISCY web server for interface prediction, based on evolutionary conservation and other
 biophysical properties. By the end of this tutorial, you should know how to setup a HADDOCK run and
 interpret its results in terms of biological insights.
 
@@ -168,27 +168,24 @@ structures. For example, certain residues tend to be overrepresented at protein-
 This information, combined with evolutionary conservation and with a surface clustering algorithm
 that finds groups of surface residues meeting both the previous criteria results in reasonably
 accurate predictions. This is the basis of the
-[WHISCY](https://www.nmr.chem.uu.nl/Software/whiscy/startpage.htm) algorithm. A more advanced
-predictor, the [CPORT](https://alcazar.science.uu.nl/services/CPORT/) web server, judiciously
-combines (up to) 6 different predictors to provide a consensus prediction that is more robust and
-more reliable than any of the individual predictors alone. CPORT was designed to provide
+[WHISCY](https://wenmr.science.uu.nl/whiscy/) web server. WHISCY was designed to provide
 predictions for HADDOCK. The server also returns a PDB file of the
-original structure loaded with the predictions in the temperature factor column. This is extremely
-helpful to visualize the predictions in Pymol.
+original structure loaded with the predictions in the temperature factor column (`protein_A_bfactor.pdb`,
+for chain A). This is extremely helpful to visualize the predictions in Pymol.
 
 <a class="prompt prompt-info">
-  Submit the homology model of mouse MDM2 to the CPORT web server and load the resulting PDB file
-in Pymol.
+  Submit the homology model of mouse MDM2 to the WHISCY web server, with the options for interface
+propensities and surface smoothing turned on, and load the resulting PDB file in Pymol.
 </a>
 <a class="prompt prompt-pymol">
-    spectrum b, cyan_red, cport
+    spectrum b, cyan_red
 </a>
 <a class="prompt prompt-question">
     Do the predictions highlight a particular region of the homology model?
 </a>
 
 <a class="prompt prompt-info">
-  Note down the list of residues predicted by CPORT to be part of an interface.
+  Note down the list of active residues predicted by WHISCY to be part of an interface.
 </a>
 
 
@@ -281,7 +278,7 @@ Which chain to be used? -> All (our PDB only contains one chain)
 PDB structure to submit -> Browse and select the homology model you prepared before
 </a>
 <a class="prompt prompt-info">
-Active residues (directly involved in the interaction) -> Input here the list of active residues returned by CPORT for MDM2
+Active residues (directly involved in the interaction) -> Input here the list of active residues returned by WHISCY for MDM2
 </a>
 <a class="prompt prompt-info">
 Passive residues (surrounding surface residues) -> Leave blank (passive should only be defined if active residues are defined for the second molecule)
@@ -350,7 +347,7 @@ The definition of restraints does require some thoughts. Active residues in HADD
 *might* be at the interface. Ambiguous Interaction Restraints, or AIRs, are created
 between each active residue of a partner and the combination of active and passive residues of the other partner.
 An active residue which is not at the interface will cause an energy penalty while this is not the case for passive residues.
-For the docking of MDM2 and p53, active residues on MDM2 are taken from [CPORT](https://alcazar.science.uu.nl/services/CPORT) predictions,
+For the docking of MDM2 and p53, active residues on MDM2 are taken from [WHISCY](https://wenmr.science.uu.nl/whiscy/) predictions,
 while the peptide is only defined as passive. This follows the recipe published in our [Structure 2013](https://dx.plos.org/10.1371/journal.pone.0058769) paper
 In that way the active residues of the protein will attract the peptide, while peptide residues do not have
 all to make contacts per se.
@@ -360,11 +357,12 @@ all to make contacts per se.
 
 For this unfold the **Distance restraints menu**.
 
-Since we have used [CPORT](https://alcazar.science.uu.nl/services/CPORT) to define the putative interface
+Since we have used [WHISCY](https://wenmr.science.uu.nl/whiscy/) predictions to define the putative interface
 on MDM2 it is recommended to increase the fraction of restraints
-randomly deleted for each docking trial. By default this is 50%. In CPORT, however, we rather overpredict than underpredict
-to make sure that the binding site is covered by our predictions. Because of this overprediction it is therefore recommended to
-increase the fraction of randomly deleted restraints to 87.5% (as described in our [CPORT paper](https://doi.org/doi:10.1371/journal.pone.0017695)).
+randomly deleted for each docking trial. By default this is 50%. Interface predictions, however, usually contain false positives,
+and we rather overpredict than underpredict to make sure that the binding site is covered by our predictions. Because of this
+overprediction it is therefore recommended to increase the fraction of randomly deleted restraints to 87.5% (as described in our
+[paper on prediction-driven docking](https://doi.org/doi:10.1371/journal.pone.0017695)).
 For this change the value of the number of partitions:
 
 <a class="prompt prompt-info">

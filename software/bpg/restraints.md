@@ -205,11 +205,11 @@ table, th, td {
 
 In bonvinlab a number of complementary webservers have been developed to help users to reevaluate restraints. 
 
-## [CPORT](http://alcazar.science.uu.nl/services/CPORT/) 
+## [WHISCY](https://wenmr.science.uu.nl/whiscy/) 
 
-[CPORT](http://alcazar.science.uu.nl/services/CPORT/) is an algorithm for the prediction of protein-protein interface residues. It combines six interface prediction methods into a consensus predictor.
+[WHISCY](https://wenmr.science.uu.nl/whiscy/) is an algorithm for the prediction of protein-protein interface residues. It combines sequence conservation with structural information and interface propensities, and returns lists of active and passive residues for HADDOCK.
 
-Tutorials using CPORT:
+Tutorials using WHISCY:
 
 * [HADDOCKing of the p53 N-terminal peptide to MDM2](/education/molmod/docking/)
 

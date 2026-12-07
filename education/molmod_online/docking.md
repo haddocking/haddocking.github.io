@@ -10,7 +10,7 @@ image:
 {:.no_toc}
 
 This tutorial introduces protein-protein docking using the HADDOCK web server. It also introduces
-the CPORT web server for interface prediction, based on evolutionary conservation and other
+the WHISCY web server for interface prediction, based on evolutionary conservation and other
 biophysical properties. By the end of this tutorial, you should know how to setup a HADDOCK run and
 interpret its results in terms of biological insights.
 
@@ -204,7 +204,7 @@ solely on the evolutionary conservation analysis?
 
 ### Predicting interface residues
 
-Besides sequence conservation, other features can be used to predict possible interfaces on protein structures. For example, certain residues tend to be overrepresented at protein-protein interfaces. This information, combined with evolutionary conservation and with a surface clustering algorithm that finds groups of surface residues meeting both the previous criteria results in reasonably accurate predictions. This is the basis of the [WHISCY](https://wenmr.science.uu.nl/whiscy/){:target="_blank"} server. A more advanced predictor, the [CPORT](https://alcazar.science.uu.nl/services/CPORT/){:target="_blank"} web server, judiciously combines (up to) 6 different predictors to provide a consensus prediction that is more robust and more reliable than any of the individual predictors alone. 
+Besides sequence conservation, other features can be used to predict possible interfaces on protein structures. For example, certain residues tend to be overrepresented at protein-protein interfaces. This information, combined with evolutionary conservation and with a surface clustering algorithm that finds groups of surface residues meeting both the previous criteria results in reasonably accurate predictions. This is the basis of the [WHISCY](https://wenmr.science.uu.nl/whiscy/){:target="_blank"} server. 
 
 Many tools in science are developed by dedicated PhD students and postdocs. Unfortunately, over time, some of these tools may become unavailable as maintaining and supporting them requires significant time and effort. In such cases, it may be necessary to use alternative tools.
 
@@ -352,7 +352,7 @@ In that way the active residues of the protein will attract the peptide, while p
 all to make contacts per se.
 
 * **Step 6:** Specify the active residues for the first molecule. For this unfold the `Molecule 1 - parameters` if it isn't already unfolded.
-In this stage we will make use of the active residues returned by CPORT for MDM2
+In this stage we will make use of the active residues returned by ARCTIC-3D for MDM2
 
 <a class="prompt prompt-info">
   Active residues (directly involved in the interaction) -> Input here the list of active residues returned by ARCTIC-3D for MDM2
@@ -583,7 +583,7 @@ MDM2? Can you identify key residues that might be "hotspots" of this interaction
 The best way to validate your docking is to compare your solution to an experimental structure. Luckily for us, there is a human MDM2 bound to the transactivation domain of p53 under PDB code: [1YCR](https://www.rcsb.org/structure/1YCR){:target="_blank"}. One can download this complex or simply fetch it with Pymol.
 
 <a class="prompt prompt-question">
- Does your docking solution resemble the complex of human MDM2 and p53?  Was the active site identified correctly by CPORT?
+ Does your docking solution resemble the complex of human MDM2 and p53?  Was the active site identified correctly by ARCTIC-3D?
 </a>
 
 

@@ -125,7 +125,7 @@ The final models are automatically clustered based on a specific similarity meas
 <hr>
 ## Extracting antibody amino acid sequence to gain information about the paratope
 
-Nowadays there are several computational tools that can identify the paratope from the provided antibody sequence. In this tutorial we will use the one developed in our group [ProABC-2](https://github.com/haddocking/proabc-2){:target="_blank"}. ProABC-2 uses a convolutional neural network to identify not only residues which are located in the paratope region but also the nature of interactions they are most likely involved in (hydrophobic or hydrophilic). The work is described in [Ambrosetti, *et al* Bioinformatics, 2020](https://academic.oup.com/bioinformatics/article/36/20/5107/5873593){:target="_blank"}.
+Nowadays there are several computational tools that can identify the paratope from the provided antibody sequence. In this tutorial we will use the one developed in our group [ProABC-2](https://wenmr.science.uu.nl/proabc2){:target="_blank"} (code on [GitHub](https://github.com/haddocking/proabc-2){:target="_blank"}). ProABC-2 uses a convolutional neural network to identify not only residues which are located in the paratope region but also the nature of interactions they are most likely involved in (hydrophobic or hydrophilic). The work is described in [Ambrosetti, *et al* Bioinformatics, 2020](https://academic.oup.com/bioinformatics/article/36/20/5107/5873593){:target="_blank"}.
 
 
 ### Using PDB tools to extract the amino acid sequence 
@@ -175,8 +175,11 @@ If you wish to save the pipeline after this step, click on **Download JSON pipel
 ### Using ProABC-2 to identify the paratope
 
 
-Because of security issues we had to discontinue the ProABC-2 service. The code is however freely available from our [GitHub repository](https://github.com/haddocking/proabc-2){:target="_blank"}, which also include a docker container to run the server.
-The ProABC-2 prediction will be provided below, so no need to run the predictions at this stage.  
+ProABC-2 is available as a [web service](https://wenmr.science.uu.nl/proabc2){:target="_blank"} on our WeNMR portal (registration required). It takes the sequences of the heavy and light chains as input.
+
+<a class="prompt prompt-info"> Open the ProABC-2 web server and upload heavy_chain.fasta as the heavy chain and light_chain.fasta as the light chain. Click on **Submit**.</a>
+
+The ProABC-2 prediction for this antibody is also provided below, in case you prefer not to run it yourself.  
 
 **Note:** ProABC-2 uses the [Chothia numbering scheme](https://pubmed.ncbi.nlm.nih.gov/9367782/?otool=inluulib){:target="_blank"} for antibodies and only shows results for the antibody Fv domains. Insertions created by this numbering scheme (e.g. 82A,82B,82C) cannot be processed by HADDOCK directly and renumbering is necessary before starting the docking. Extracting active residues corresponding to this renumbered structures can be done locally as described in [Ambrosetti, *et al* ArXiv, 2020](https://arxiv.org/abs/2005.03283){:target="_blank"}. For simplicity we have already done this for you in this tutorial.
 
